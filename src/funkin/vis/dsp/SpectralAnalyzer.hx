@@ -125,7 +125,7 @@ class SpectralAnalyzer
 	{
 		if (audioSource == null || audioSource.buffer == null)
 		{
-			throw "The audio source needs to have an valid audio buffer";
+			throw "The audio source needs to have a valid audio buffer.";
 		}
 
 		this.audioSource = audioSource;
